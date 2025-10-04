@@ -265,17 +265,3 @@ docker-compose logs -f redis
 ## 📄 许可证
 
 本项目采用 MIT 许可证 - 查看 [LICENSE](LICENSE) 文件了解详情
-
-## 📞 联系方式
-
-- 项目维护者: [Your Name]
-- 邮箱: [your.email@example.com]
-- 项目链接: [https://github.com/yourusername/firelens-ai-server]
-
-## 🙏 致谢
-
-- [FastAPI](https://fastapi.tiangolo.com/) - 现代、快速的 Web 框架
-- [PostGIS](https://postgis.net/) - 地理空间数据库扩展
-- [Scikit-learn](https://scikit-learn.org/) - 机器学习库
-- [OpenAI](https://openai.com/) - 自然语言处理 API
-
